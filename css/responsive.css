@@ -1,0 +1,2359 @@
+
+/* =========================
+   TABLET & MOBILE - 768px
+========================= */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    .header {
+        width: 94%;
+        left: 3%;
+        top: 10px;
+        border-radius: 10px;
+    }
+
+    .navbar {
+        width: 100%;
+        min-height: 55px;
+        padding: 5px 15px;
+        box-sizing: border-box;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    /* LOGO */
+
+    .logo {
+        margin-left: 0;
+        font-size: 17px;
+        gap: 8px;
+        flex-shrink: 0;
+    }
+
+    .logo img {
+        width: 30px;
+        height: 30px;
+    }
+
+    /* HAMBURGER */
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+        margin-right: 0;
+        padding: 5px;
+
+        background: none;
+        border: none;
+        color: #102D59;
+        font-size: 25px;
+        cursor: pointer;
+        flex-shrink: 0;
+    }
+
+    /* NAVIGATION MENU */
+
+    .nav-menu {
+    display: flex;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 0 20px;
+
+    background: #FFFFFF;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    border-radius: 12px;
+    box-shadow:none !important;
+
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    visibility: hidden;
+
+    transform: translateY(-10px);
+
+    transition:
+        max-height 0.5s ease,
+        opacity 0.4s ease,
+        transform 0.4s ease,
+        padding 0.4s ease,
+        visibility 0.4s ease;
+}
+
+.nav-menu.active {
+    max-height: 450px;
+    opacity: 1;
+    visibility: visible;
+    padding: 25px 20px;
+    transform: translateY(0);
+}
+
+    /* NAV LINKS */
+
+    .nav-menu li {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        text-align: center;
+    }
+
+    .nav-menu a {
+        display: inline-block;
+        font-size: 15px;
+        text-decoration: none;
+    }
+     .header-actions {
+        display: none;
+    }
+
+    .mobile-menu-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        margin-top: 15px;
+        padding-top: 18px;
+    }
+
+    /* APPLY BUTTON */
+
+    .apply-btn {
+        display: none;
+    }
+
+    /* HERO SECTION - 768px */
+
+
+    .hero {
+        height: 420px;
+        margin-top: 85px;
+        padding: 100px 5% 50px;
+        background-size: cover;
+        background-position: center;
+        border-radius: 15px;
+    }
+
+    .hero-content {
+        max-width: 430px;
+        transform: translateY(-10px);
+    }
+
+    .hero-tag {
+        font-size: 11px;
+        margin-bottom: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+        line-height: 1.2;
+        margin-bottom: 18px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        line-height: 1.7;
+        max-width: 380px;
+        margin-bottom: 22px;
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+
+    .btn-primary,
+    .btn-outline {
+        padding: 11px 17px;
+        font-size: 13px;
+    }
+
+        .highlights {
+        padding: 55px 5%;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .highlights-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        max-width: 600px;
+    }
+
+    .highlight-card {
+        padding: 18px 12px;
+        min-height: 195px;
+    }
+
+    .highlight-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+        margin-bottom: 13px;
+    }
+
+    .highlight-card h3 {
+        font-size: 17px;
+    }
+
+    .highlight-card p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+     .principal-message {
+        padding: 45px 5%;
+    }
+
+    .principal-container {
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .principal-image {
+        max-width: 50%;
+        height: 320px;
+        margin-left: -15px;
+    }
+
+    .principal-content {
+        padding-left: 15px;
+        transform: translateY(-15px);
+    }
+
+    .principal-content .section-tag {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .principal-content h2 {
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+
+    .principal-content p {
+        font-size: 13px;
+        line-height: 1.7;
+        margin-bottom: 12px;
+    }
+
+    .principal-btn {
+        margin-top: 12px;
+        padding: 9px 16px;
+        font-size: 12px;
+    }
+
+        .notice-board {
+        padding: 40px 5%;
+    }
+
+    .notice-board .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .notice-board .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .notice-board .section-heading p {
+        font-size: 14px;
+    }
+
+    .notice-container {
+        max-width: 600px;
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .featured-notice {
+        min-height: 350px;
+        padding: 35px;
+    }
+
+    .featured-notice h2 {
+        font-size: 32px;
+    }
+
+    .featured-notice p {
+        font-size: 15px;
+    }
+
+    .latest-notices > h2 {
+        font-size: 28px;
+    }
+
+    .notice-item {
+        height: 125px;
+        min-height: 125px;
+    }
+
+    .notice-info {
+        padding: 15px;
+    }
+
+    .notice-info h3 {
+        font-size: 17px;
+    }
+
+    .notice-info p {
+        font-size: 13px;
+    }
+  /* FEATURED NOTICE */
+
+    .featured-notice {
+        min-height: 350px;
+        padding: 30px;
+    }
+
+    .important-badge {
+        padding: 9px 20px;
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+
+    .featured-notice h2 {
+        font-size: 30px;
+        max-width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .featured-notice p {
+        font-size: 14px;
+        line-height: 1.7;
+        max-width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .featured-btn {
+        padding: 12px 23px;
+        font-size: 14px;
+    }
+
+    /* LATEST NOTICES */
+
+    .latest-notices > h2 {
+        font-size: 28px;
+        margin-bottom: 18px;
+    }
+
+    .notice-item {
+        height: 125px;
+        min-height: 125px;
+    }
+
+    .notice-date {
+        width: 45px;
+        min-width: 45px;
+    }
+
+    .notice-date span {
+        font-size: 12px;
+    }
+
+    .notice-info {
+        padding: 10px;
+    }
+
+    .notice-info h3 {
+        font-size: 15px;
+        margin-bottom: 7px;
+    }
+
+    .notice-info p {
+        font-size: 12px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 25px 5% 0;
+        border-radius: 15px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1.3fr;
+        gap: 25px;
+        padding-bottom: 20px;
+    }
+
+    .footer-logo img {
+        width: 95px;
+        height: 75px;
+    }
+
+    .footer-column h3 {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .footer-links ul {
+        column-gap: 12px;
+        row-gap: 10px;
+    }
+
+    .footer-links ul li a {
+        font-size: 12px;
+    }
+
+    .footer-column p {
+        font-size: 12px;
+    }
+
+    .footer-social a {
+        width: 34px;
+        height: 34px;
+    }
+
+    .footer-social a i {
+        font-size: 18px;
+    }
+
+    .footer-bottom {
+        padding: 11px 0;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+
+
+
+
+}
+
+
+
+
+/* =========================
+   MOBILE - 480px
+========================= */
+
+@media (max-width: 480px) {
+
+    /* HEADER */
+
+    .header {
+        width: 94%;
+        left: 3%;
+        top: 8px;
+        border-radius: 10px;
+    }
+
+    .navbar {
+        min-height: 48px;
+        padding: 5px 12px;
+        gap: 8px;
+    }
+
+    /* LOGO */
+
+    .logo {
+        margin-left: 0;
+        font-size: 15px;
+        gap: 7px;
+    }
+
+    .logo img {
+        width: 27px;
+        height: 27px;
+    }
+
+    /* HAMBURGER */
+
+    .menu-toggle {
+        display: block;
+        font-size: 23px;
+    }
+
+    /* NAVIGATION */
+
+    .nav-menu {
+        top: calc(100% + 15px);
+        gap: 18px;
+        padding: 0 15px;
+        border-radius: 10px;
+
+        transform: translateY(-10px);
+
+        transition:
+            max-height 0.5s ease,
+            opacity 0.4s ease,
+            transform 0.4s ease,
+            padding 0.4s ease,
+            visibility 0.4s ease;
+    }
+
+    /* MENU OPEN */
+
+    .nav-menu.active {
+        max-height: 450px;
+        opacity: 1;
+        visibility: visible;
+        padding: 25px 15px;
+        transform: translateY(0);
+    }
+
+    /* NAV LINKS */
+
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-menu a {
+        font-size: 14px;
+    }
+
+    /* APPLY BUTTON */
+
+    .apply-btn {
+        display: none;
+    }
+
+    /* HERO SECTION - 480px */
+
+
+    .hero {
+        margin-top: 75px;
+        padding: 80px 6% 35px;
+        background-size: cover;
+        background-position: 75% center;
+        height: 400px;
+        border-radius: 12px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        transform: translateY(-5px);
+    }
+
+    .hero-tag {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        margin-bottom: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+        line-height: 1.25;
+        margin-bottom: 15px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        line-height: 1.6;
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .btn-primary,
+    .btn-outline {
+        padding: 10px 13px;
+        font-size: 11px;
+    }
+
+     .highlights {
+        padding: 45px 5%;
+    }
+
+    .section-heading {
+        margin-bottom: 25px;
+    }
+
+    .section-heading span {
+        font-size: 10px;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .highlights-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        max-width: 320px;
+    }
+
+    .highlight-card {
+        min-height: 185px;
+        padding: 18px 15px;
+    }
+
+    .highlight-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+        margin-bottom: 12px;
+    }
+
+    .highlight-card h3 {
+        font-size: 17px;
+        margin-bottom: 8px;
+    }
+
+    .highlight-card p {
+        font-size: 13px;
+        line-height: 1.6;
+        margin-bottom: 12px;
+    }
+
+    .highlight-link {
+        font-size: 12px;
+        padding: 8px 14px;
+    }
+
+     .principal-message {
+        padding: 35px 6%;
+    }
+
+    .principal-container {
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 25px;
+    }
+
+    .principal-image {
+        width: 100%;
+        max-width: 100%;
+        height: 280px;
+        margin-left: 0;
+    }
+
+    .principal-content {
+        width: 100%;
+        padding-left: 0;
+        transform: none;
+    }
+
+    .principal-content .section-tag {
+        font-size: 10px;
+        margin-bottom: 10px;
+    }
+
+    .principal-content h2 {
+        font-size: 24px;
+        margin-bottom: 12px;
+    }
+
+    .principal-content p {
+        font-size: 13px;
+        line-height: 1.7;
+        max-width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .principal-btn {
+        margin-top: 10px;
+        padding: 9px 16px;
+        font-size: 12px;
+    }
+
+        .notice-board {
+        padding: 30px 5%;
+    }
+
+    .notice-board .section-heading {
+        margin-bottom: 25px;
+    }
+
+    .notice-board .section-heading span {
+        font-size: 11px;
+    }
+
+    .notice-board .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .notice-board .section-heading p {
+        font-size: 13px;
+    }
+
+    .notice-container {
+        gap: 28px;
+    }
+
+    .featured-notice {
+        min-height: 320px;
+        padding: 25px;
+    }
+
+    .important-badge {
+        font-size: 12px;
+        padding: 9px 18px;
+        margin-bottom: 18px;
+    }
+
+    .featured-notice h2 {
+        font-size: 27px;
+    }
+
+    .featured-notice p {
+        font-size: 13px;
+        line-height: 1.7;
+        margin-bottom: 22px;
+    }
+
+    .featured-btn {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+
+    .latest-notices > h2 {
+        font-size: 25px;
+        margin-bottom: 18px;
+    }
+
+    .notice-item {
+        height: 115px;
+        min-height: 115px;
+        margin-bottom: 12px;
+    }
+
+    .notice-date {
+        width: 40px;
+        min-width: 40px;
+    }
+
+    .notice-date span {
+        font-size: 12px;
+    }
+
+    .notice-info {
+        padding: 10px;
+    }
+
+    .notice-info h3 {
+        font-size: 15px;
+        margin-bottom: 6px;
+    }
+
+    .notice-info p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+        /* FEATURED NOTICE */
+
+    .featured-notice {
+        min-height: 320px;
+        padding: 22px;
+    }
+
+    .important-badge {
+        padding: 8px 17px;
+        font-size: 12px;
+        margin-bottom: 15px;
+    }
+
+    .featured-notice h2 {
+        font-size: 25px;
+        line-height: 1.3;
+        margin-bottom: 12px;
+    }
+
+    .featured-notice p {
+        font-size: 13px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .featured-btn {
+        padding: 11px 20px;
+        font-size: 13px;
+    }
+
+    /* LATEST NOTICES */
+
+    .latest-notices > h2 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .notice-item {
+        height: 115px;
+        min-height: 115px;
+        margin-bottom: 10px;
+    }
+
+    .notice-date {
+        width: 38px;
+        min-width: 38px;
+    }
+
+    .notice-date span {
+        font-size: 11px;
+    }
+
+    .notice-info {
+        padding: 8px;
+    }
+
+    .notice-info h3 {
+        font-size: 13px;
+        margin-bottom: 5px;
+    }
+
+    .notice-info p {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 22px 6% 0;
+        border-radius: 12px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 22px 15px;
+        padding-bottom: 18px;
+    }
+
+    .footer-logo img {
+        width: 80px;
+        height: 65px;
+    }
+
+    .footer-column h3 {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .footer-links ul {
+        column-gap: 8px;
+        row-gap: 9px;
+    }
+
+    .footer-links ul li a {
+        font-size: 11px;
+    }
+
+    .footer-column p {
+        font-size: 11px;
+        line-height: 1.5;
+        margin-bottom: 7px;
+    }
+
+    .footer-social {
+        gap: 8px;
+    }
+
+    .footer-social a {
+        width: 31px;
+        height: 31px;
+    }
+
+    .footer-social a i {
+        font-size: 16px;
+    }
+
+    .footer-bottom {
+        padding: 10px 0;
+    }
+
+    .footer-bottom p {
+        font-size: 10px;
+    }
+
+
+
+}
+
+
+/* <===========responsive tchr============> */
+
+
+@media (max-width: 768px) {
+
+    /* HERO */
+
+    .teachers-hero {
+        width: 94%;
+        height: 420px;
+        margin-top: 25px;
+        padding: 100px 6% 50px;
+        background-position: center;
+    }
+
+    .teachers-hero-content {
+        width: 65%;
+        max-width: 450px;
+        transform: translateY(-15px);
+    }
+
+    .teachers-tag {
+        font-size: 11px;
+        margin-bottom: 14px;
+    }
+
+    .teachers-hero-content h1 {
+        font-size: 36px;
+    }
+
+    .teachers-hero-content p {
+        font-size: 13px;
+        line-height: 1.7;
+        max-width: 350px;
+    }
+
+    .teachers-btn {
+        padding: 11px 20px;
+        font-size: 12px;
+    }
+
+    /* TEACHERS SECTION */
+
+    .teachers-section {
+        padding: 50px 4%;
+    }
+
+    .teachers-heading {
+        margin-bottom: 25px;
+    }
+
+    .teachers-heading h2 {
+        font-size: 28px;
+    }
+
+    .teachers-heading p {
+        font-size: 13px;
+    }
+
+    /* TEACHER CARDS */
+
+    .teachers-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+        margin-top: 28px;
+    }
+
+    .teacher-card {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .teacher-image {
+        width: 90px;
+        height: 115px;
+    }
+
+    .teacher-info h3 {
+        font-size: 15px;
+    }
+
+    .teacher-info p {
+        font-size: 10px;
+    }
+
+    .teacher-subject {
+        font-size: 9px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 25px 4% 0;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .footer-logo img {
+        width: 100px;
+        height: 75px;
+    }
+
+    .footer-column h3 {
+        font-size: 15px;
+    }
+
+    .footer-column p,
+    .footer-links ul li a {
+        font-size: 12px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    /* HERO */
+
+    .teachers-hero {
+        width: 94%;
+        height: 380px;
+        margin-top: 20px;
+        padding: 85px 6% 35px;
+        border-radius: 15px;
+        background-position: center;
+    }
+
+    .teachers-hero-content {
+        width: 85%;
+        max-width: 100%;
+        transform: translateY(-10px);
+    }
+
+    .teachers-tag {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        margin-bottom: 12px;
+    }
+
+    .teachers-hero-content h1 {
+        font-size: 29px;
+        line-height: 1.25;
+        margin-bottom: 13px;
+    }
+
+    .teachers-hero-content p {
+        font-size: 12px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+    .teachers-btn {
+        padding: 10px 17px;
+        font-size: 11px;
+        gap: 8px;
+    }
+
+    /* TEACHERS SECTION */
+
+    .teachers-section {
+        padding: 40px 5%;
+    }
+
+    .teachers-heading {
+        margin-bottom: 22px;
+    }
+
+    .teachers-heading span {
+        font-size: 11px;
+    }
+
+    .teachers-heading h2 {
+        font-size: 25px;
+        margin: 8px 0;
+    }
+
+    .teachers-heading p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    /* TEACHER CARDS */
+
+    .teachers-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .teacher-card {
+        width: 100%;
+        max-width: 350px;
+        margin: auto;
+        gap: 14px;
+        padding: 11px;
+        border-radius: 22px 22px 9px 9px;
+    }
+
+    .teacher-image {
+        width: 100px;
+        height: 120px;
+        border-radius: 17px 17px 5px 5px;
+    }
+
+    .teacher-info {
+        padding: 5px 0;
+    }
+
+    .teacher-info::before {
+        width: 25px;
+        margin-bottom: 8px;
+    }
+
+    .teacher-subject {
+        font-size: 10px;
+        margin-bottom: 5px;
+    }
+
+    .teacher-info h3 {
+        font-size: 17px;
+        margin-bottom: 5px;
+    }
+
+    .teacher-info p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 22px 6% 0;
+        border-radius: 15px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 22px 15px;
+        padding-bottom: 18px;
+    }
+
+    .footer-logo img {
+        width: 85px;
+        height: 70px;
+    }
+
+    .footer-column h3 {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .footer-links ul {
+        grid-template-columns: 1fr;
+        row-gap: 9px;
+    }
+
+    .footer-links ul li a {
+        font-size: 11px;
+    }
+
+    .footer-column p {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .footer-social {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .footer-social a {
+        width: 32px;
+        height: 32px;
+    }
+
+    .footer-social a i {
+        font-size: 16px;
+    }
+
+    .footer-social svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .footer-bottom {
+        padding: 11px 0;
+    }
+
+    .footer-bottom p {
+        font-size: 10px;
+    }
+
+}
+/*===========responsiveabout===================*/
+
+
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 45px 6%;
+        margin-top: 60px !important;
+    }
+
+    .about-hero-content {
+        max-width: 100%;
+    }
+
+    .about-hero-content h1 {
+        font-size: 38px;
+    }
+
+    .about-hero-image {
+        height: 320px;
+    }
+
+    .history-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 60px 6%;
+    }
+
+    .history-image {
+        height: 330px;
+    }
+
+    .mission-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .facilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .about-hero {
+        width: 92%;
+        margin-top: 20px;
+        padding: 35px 6%;
+        margin-top: 50px !important;
+    }
+
+    .about-hero-content h1 {
+        font-size: 31px;
+    }
+
+    .about-hero-content p {
+        font-size: 13px;
+    }
+
+    .about-hero-image {
+        height: 240px;
+    }
+
+    .history-section {
+        padding: 45px 6%;
+    }
+
+    .history-image {
+        height: 250px;
+    }
+
+    .history-content h2,
+    .mission-heading h2,
+    .facilities-heading h2 {
+        font-size: 28px;
+    }
+
+    .mission-section,
+    .facilities-section {
+        padding: 50px 6%;
+    }
+
+    .mission-container,
+    .facilities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-box {
+        padding: 25px;
+    }
+
+    .facility-image {
+        height: 220px;
+    }
+
+    .about-closing {
+        width: 92%;
+        padding: 45px 20px;
+        margin-bottom: 45px;
+    }
+
+    .closing-content h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+/* /*================responsive============ */
+/* =========================================
+   TABLET RESPONSIVE - 768px
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* HERO SECTION */
+
+    .academic-hero {
+        width: 88%;
+        min-height: auto;
+        margin: 55px auto 25px;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .academic-hero-content {
+        padding: 20px 0;
+    }
+
+    .academic-hero h1 {
+        font-size: 32px;
+    }
+
+    .academic-hero-content > p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .academic-hero-image {
+        height: 340px;
+    }
+
+    .hero-note {
+        margin-top: 22px;
+    }
+
+
+    /* COMMON SECTION HEADING */
+
+    .section-heading {
+        width: 90%;
+        margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+        font-size: 31px;
+    }
+
+
+    /* ACADEMIC CLASSES */
+
+    .academic-classes {
+        width: 90%;
+    }
+
+    .academic-cards {
+        width: 92%;
+        margin: 40px auto;
+        gap: 55px;
+    }
+
+    .academic-card {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        min-height: auto;
+    }
+
+    .academic-card-image {
+        height: 310px;
+        padding: 9px;
+    }
+
+    .academic-card-content {
+        padding: 15px 0;
+    }
+
+    .academic-card-content h3 {
+        font-size: 30px;
+    }
+
+    .class-range {
+        font-size: 11px;
+    }
+
+    .academic-card-content p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .academic-card-content a {
+        padding: 11px 17px;
+        font-size: 11px;
+    }
+
+
+    /* LEARNING JOURNEY */
+
+    .learning-journey {
+        width: 90%;
+        padding: 40px 4%;
+    }
+
+    .journey-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 15px;
+    }
+
+
+    /* ACHIEVEMENTS */
+
+    .achievements-section {
+        width: 88%;
+        gap: 30px;
+        margin: 65px auto;
+    }
+
+    .achievements-content h2 {
+        font-size: 30px;
+    }
+
+    .achievements-content p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .achievements-image {
+        height: 320px;
+        padding: 9px;
+    }
+
+    .achievement-points {
+        gap: 15px 10px;
+    }
+
+    .achievement-points div {
+        font-size: 10px;
+    }
+
+
+    /* BEYOND CLASSROOM */
+
+    .beyond-classroom {
+        width: 88%;
+        gap: 35px;
+        margin: 65px auto 25px;
+    }
+
+    .beyond-image {
+        height: 340px;
+        padding: 9px;
+    }
+
+    .beyond-image-label {
+        right: -10px;
+        width: 90px;
+        height: 75px;
+    }
+
+    .beyond-content h2 {
+        font-size: 30px;
+    }
+
+    .beyond-description {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .beyond-features {
+        gap: 15px 10px;
+    }
+
+    .beyond-feature {
+        font-size: 10px;
+    }
+
+
+    /* SUBJECTS */
+
+    .subjects-section {
+        padding: 45px 4% 65px;
+    }
+
+    .subject-tags {
+        gap: 10px;
+    }
+
+    .subject-tags span {
+        padding: 10px 15px;
+    }
+
+
+    /* CTA SECTION */
+
+    .academic-cta {
+        width: 90%;
+        min-height: 250px;
+        padding: 40px 35px;
+        gap: 20px;
+    }
+
+    .cta-content h2 {
+        font-size: 30px;
+    }
+
+    .cta-brand {
+        min-width: 160px;
+    }
+
+}
+/* =========================================
+   MOBILE RESPONSIVE - 480px
+========================================= */
+
+@media (max-width: 480px) {
+
+    /* HERO SECTION */
+
+    .academic-hero {
+        width: 90%;
+        min-height: auto;
+        margin: 35px auto 25px;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .academic-hero-content {
+        padding: 10px 0;
+    }
+
+    .academic-eyebrow,
+    .section-label {
+        font-size: 9px;
+    }
+
+    .academic-hero h1 {
+        font-size: 30px;
+        margin: 15px 0;
+    }
+
+    .academic-hero-content > p {
+        font-size: 12px;
+        line-height: 1.8;
+        margin-bottom: 20px;
+    }
+
+    .academic-hero-buttons {
+        gap: 10px;
+    }
+
+    .academic-btn {
+        min-height: 42px;
+        padding: 0 14px;
+        font-size: 10px;
+    }
+
+    .hero-note {
+        margin-top: 20px;
+        font-size: 9px;
+    }
+
+    .academic-hero-image {
+        height: 260px;
+        padding: 8px;
+        border-radius: 10px 10px 65px 10px;
+    }
+
+    .academic-hero-image img {
+        border-radius: 6px 6px 55px 6px;
+    }
+
+
+    /* COMMON SECTION HEADING */
+
+    .section-heading {
+        width: 90%;
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .section-heading p {
+        font-size: 11px;
+    }
+
+
+    /* ACADEMIC CLASSES */
+
+    .academic-classes {
+        width: 90%;
+        padding: 20px 0;
+    }
+
+    .academic-cards {
+        width: 90%;
+        margin: 30px auto;
+        gap: 45px;
+    }
+
+    .academic-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        min-height: auto;
+    }
+
+    /* All images first, content second */
+
+    .academic-card:nth-child(odd) .academic-card-image,
+    .academic-card:nth-child(even) .academic-card-image {
+        grid-column: 1;
+        grid-row: 1;
+        height: 250px;
+        padding: 8px;
+    }
+
+    .academic-card:nth-child(odd) .academic-card-content,
+    .academic-card:nth-child(even) .academic-card-content {
+        grid-column: 1;
+        grid-row: 2;
+        padding: 10px 0;
+    }
+
+    .academic-card-content h3 {
+        font-size: 29px;
+    }
+
+    .card-number {
+        width: 38px;
+        height: 38px;
+        font-size: 13px;
+        margin-bottom: 14px;
+    }
+
+    .class-range {
+        font-size: 11px;
+        margin-bottom: 13px;
+    }
+
+    .academic-card-content p {
+        font-size: 12px;
+        line-height: 1.8;
+        margin-bottom: 20px;
+    }
+
+    .academic-card-content a {
+        padding: 11px 18px;
+        font-size: 11px;
+    }
+
+
+    /* LEARNING JOURNEY */
+
+    .learning-journey {
+        width: 90%;
+        margin: 40px auto;
+        padding: 35px 18px;
+        border-radius: 18px;
+    }
+
+    .journey-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 22px 10px;
+    }
+
+    .journey-item {
+        padding: 10px 5px;
+    }
+
+    .journey-icon {
+        width: 52px;
+        height: 45px;
+        font-size: 18px;
+    }
+
+    .journey-item h3 {
+        font-size: 17px;
+    }
+
+    .journey-item p {
+        font-size: 10px;
+    }
+
+
+    /* ACHIEVEMENTS */
+
+    .achievements-section {
+        width: 90%;
+        margin: 55px auto;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .achievements-content {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .achievements-image {
+        grid-column: 1;
+        grid-row: 1;
+        height: 260px;
+        padding: 8px;
+    }
+
+    .achievements-content h2 {
+        font-size: 28px;
+    }
+
+    .achievements-content p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .achievement-points {
+        gap: 15px 10px;
+    }
+
+    .achievement-points div {
+        font-size: 10px;
+    }
+
+
+    /* BEYOND CLASSROOM */
+
+    .beyond-classroom {
+        width: 90%;
+        margin: 55px auto 25px;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .beyond-image {
+        height: 260px;
+        padding: 8px;
+    }
+
+    .beyond-image-label {
+        right: -8px;
+        bottom: 15px;
+        width: 85px;
+        height: 70px;
+    }
+
+    .beyond-image-label span {
+        font-size: 20px;
+    }
+
+    .beyond-content h2 {
+        font-size: 28px;
+    }
+
+    .beyond-description {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .beyond-features {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px 10px;
+    }
+
+    .beyond-feature {
+        font-size: 10px;
+    }
+
+
+    /* SUBJECTS */
+
+    .subjects-section {
+        padding: 40px 5% 55px;
+    }
+
+    .subject-tags {
+        gap: 9px;
+    }
+
+    .subject-tags span {
+        padding: 10px 13px;
+        font-size: 9px;
+    }
+
+
+    /* CTA SECTION */
+
+    .academic-cta {
+        width: 90%;
+        min-height: auto;
+        margin: 50px auto;
+        padding: 35px 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .cta-content h2 {
+        font-size: 27px;
+    }
+
+    .cta-content p {
+        font-size: 11px;
+    }
+
+    .cta-brand {
+        min-width: auto;
+    }
+
+}
+
+/* =========================================
+   TABLET RESPONSIVE - 768px admission 
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* ADMISSION HERO */
+
+    .admission-hero {
+        width: 88%;
+        min-height: auto;
+        margin: 55px auto 45px;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        margin-top: 50px !important;
+    }
+
+    .admission-hero-content {
+        padding: 15px 0;
+    }
+
+    .admission-hero-content h1 {
+        font-size: 32px;
+    }
+
+    .admission-hero-content p {
+        font-size: 12px;
+    }
+
+    .admission-hero-image {
+        height: 320px;
+    }
+
+
+    /* SECTION HEADING */
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+
+    /* ADMISSION PROCESS */
+
+    .admission-process {
+        width: 90%;
+        margin: 50px auto;
+        padding: 45px 4%;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .process-card {
+        min-height: 220px;
+        padding: 25px 20px;
+    }
+
+
+    /* REQUIRED DOCUMENTS */
+
+    .documents-section {
+        width: 88%;
+        margin: 70px auto;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .documents-content h2 {
+        font-size: 30px;
+    }
+
+    .documents-content > p {
+        font-size: 11px;
+    }
+
+    .document-item {
+        font-size: 11px;
+        gap: 10px;
+    }
+
+    .documents-image {
+        height: 330px;
+    }
+
+
+    /* ADMISSION FORM */
+
+    .admission-form-section {
+        padding: 60px 4%;
+    }
+
+    .admission-form-wrapper {
+        width: 95%;
+        max-width: 650px;
+        padding: 35px 30px;
+    }
+
+    .form-grid {
+        gap: 20px 16px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE - 480px
+========================================= */
+
+@media (max-width: 480px) {
+
+    /* ADMISSION HERO */
+
+    .admission-hero {
+        width: 90%;
+        margin: 35px auto 45px;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .admission-hero-content {
+        padding: 10px 0 0;
+    }
+
+    .admission-label,
+    .section-label {
+        font-size: 9px;
+    }
+
+    .admission-hero-content h1 {
+        font-size: 30px;
+        margin: 15px 0;
+    }
+
+    .admission-hero-content p {
+        font-size: 12px;
+        line-height: 1.8;
+        margin-bottom: 20px;
+    }
+
+    .admission-btn {
+        padding: 12px 20px;
+        font-size: 10px;
+    }
+
+    .admission-hero-image {
+        height: 260px;
+        padding: 8px;
+        border-radius: 10px 10px 65px 10px;
+    }
+
+    .admission-hero-image img {
+        border-radius: 6px 6px 55px 6px;
+    }
+
+
+    /* SECTION HEADING */
+
+    .section-heading {
+        width: 90%;
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .section-heading p {
+        font-size: 11px;
+    }
+
+
+    /* ADMISSION PROCESS */
+
+    .admission-process {
+        width: 90%;
+        margin: 40px auto;
+        padding: 40px 20px;
+        border-radius: 16px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .process-card {
+        min-height: auto;
+        padding: 25px 22px;
+    }
+
+    .process-icon {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 18px;
+        font-size: 18px;
+    }
+
+    .process-card h3 {
+        font-size: 18px;
+    }
+
+    .process-card p {
+        font-size: 11px;
+    }
+
+
+    /* REQUIRED DOCUMENTS */
+
+    .documents-section {
+        width: 90%;
+        margin: 55px auto;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .documents-content h2 {
+        font-size: 28px;
+    }
+
+    .documents-content > p {
+        font-size: 11px;
+    }
+
+    .document-list {
+        gap: 14px;
+    }
+
+    .document-item {
+        font-size: 11px;
+        padding-bottom: 11px;
+    }
+
+    .documents-image {
+        height: 260px;
+        padding: 8px;
+        border-radius: 10px 10px 10px 65px;
+    }
+
+    .documents-image img {
+        border-radius: 6px 6px 6px 55px;
+    }
+
+
+    /* ADMISSION FORM */
+
+    .admission-form-section {
+        padding: 45px 0;
+    }
+
+    .admission-form-section .section-heading {
+        margin-bottom: 28px;
+    }
+
+    .admission-form-wrapper {
+        width: 90%;
+        padding: 28px 20px;
+        border-radius: 12px;
+    }
+
+    .form-heading {
+        margin-bottom: 25px;
+        padding-bottom: 15px;
+    }
+
+    .form-heading h3 {
+        font-size: 21px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .form-group label {
+        font-size: 11px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 11px;
+        padding: 12px;
+    }
+
+    .form-submit-btn {
+        width: 100%;
+        min-height: 46px;
+        margin-top: 22px;
+    }
+
+}
+
+/* /*================responsive============= */
+
+
+/* ==============================
+   TABLET RESPONSIVE — 768px
+============================== */
+
+@media (max-width: 768px) {
+
+    /* HERO */
+
+    .gallery-hero {
+        width: 90%;
+        margin: 110px auto 60px;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .gallery-hero h1 {
+        font-size: 34px;
+    }
+
+    .gallery-hero-content p {
+        font-size: 13px;
+    }
+
+    .gallery-hero-image {
+        height: 310px;
+        padding: 7px;
+        border-radius: 70px 10px 70px 10px;
+    }
+
+    .gallery-hero-image img {
+        border-radius: 65px 7px 65px 7px;
+    }
+
+
+    /* COMMON SECTION */
+
+    .gallery-section {
+        width: 90%;
+        margin: 75px auto;
+    }
+
+    .gallery-heading h2 {
+        font-size: 32px;
+    }
+
+
+    /* EVENTS GRID */
+
+    .event-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 230px 200px 200px;
+        gap: 14px;
+    }
+
+    .event-main {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+
+    /* ACTIVITIES GRID */
+
+    .activities-section {
+        padding: 45px 4%;
+    }
+
+    .activities-gallery {
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+    }
+
+
+    /* SPORTS GRID */
+
+    .sports-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 230px 200px 200px;
+        gap: 14px;
+    }
+
+    .sports-main {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+
+    /* IMAGE CAPTION */
+
+    .image-caption {
+        padding: 55px 16px 17px;
+    }
+
+    .image-caption h3 {
+        font-size: 16px;
+    }
+
+    .image-caption span {
+        font-size: 9px;
+    }
+
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVE — 480px
+============================== */
+
+@media (max-width: 480px) {
+
+    /* HERO */
+
+    .gallery-hero {
+        width: 90%;
+        margin: 95px auto 50px;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .gallery-hero-content {
+        padding: 0;
+    }
+
+    .gallery-hero h1 {
+        font-size: 32px;
+        margin: 14px 0;
+    }
+
+    .gallery-hero-content p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .gallery-btn {
+        padding: 12px 21px;
+        font-size: 12px;
+    }
+
+    .gallery-hero-image {
+        height: 260px;
+        border-radius: 65px 10px 65px 10px;
+    }
+
+
+    /* COMMON SECTION */
+
+    .gallery-section {
+        width: 90%;
+        margin: 60px auto;
+    }
+
+    .gallery-heading {
+        margin-bottom: 25px;
+    }
+
+    .gallery-heading h2 {
+        font-size: 28px;
+    }
+
+    .gallery-heading p {
+        font-size: 12px;
+    }
+
+    .gallery-heading > span {
+        font-size: 10px;
+        letter-spacing: 1.3px;
+    }
+
+
+    /* EVENTS GRID */
+
+    .event-gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 13px;
+    }
+
+    .event-main {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .gallery-item,
+    .gallery-item img {
+        min-height: 220px;
+    }
+
+
+    /* ACTIVITIES GRID */
+
+    .activities-section {
+        width: 100%;
+        padding: 45px 5%;
+        border-radius: 0;
+    }
+
+    .activities-gallery {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .activities-gallery .gallery-item,
+    .activities-gallery .gallery-item img {
+        min-height: 170px;
+    }
+
+
+    /* SPORTS GRID */
+
+    .sports-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+        gap: 12px;
+    }
+
+    .sports-main {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .sports-gallery .gallery-item,
+    .sports-gallery .gallery-item img {
+        min-height: 170px;
+    }
+
+
+    /* IMAGE CAPTIONS */
+
+    .image-caption {
+        padding: 45px 12px 13px;
+    }
+
+    .image-caption h3 {
+        font-size: 14px;
+    }
+
+    .image-caption span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+}

@@ -1,0 +1,292 @@
+
+/* =====================================
+   MANAGE ADMISSIONS PAGE
+===================================== */
+
+.inquiries-section {
+    width: 100%;
+    background: var(--white, #FFFFFF);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(16, 45, 89, 0.06);
+    margin-top: 25px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 22px;
+    color: var(--navy, #102D59);
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: var(--muted, #64748B);
+}
+
+.inquiry-total {
+    background: var(--light-blue, #EAF2FA);
+    color: var(--navy, #102D59);
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* =====================================
+   TABLE
+===================================== */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.inquiries-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.inquiries-table thead {
+    background: #F2F6FB;
+}
+
+.inquiries-table th {
+    color: var(--navy, #102D59);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 16px 14px;
+    white-space: nowrap;
+}
+
+.inquiries-table td {
+    padding: 17px 14px;
+    border-bottom: 1px solid #E8EDF3;
+    color: var(--text, #26364D);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.inquiries-table tbody tr {
+    transition: background 0.3s ease;
+}
+
+.inquiries-table tbody tr:hover {
+    background: #F8FAFD;
+}
+
+.empty-message {
+    text-align: center !important;
+    padding: 35px !important;
+    color: var(--muted, #64748B) !important;
+}
+
+
+/* =====================================
+   ACTION BUTTONS
+===================================== */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.view-btn,
+.delete-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.view-btn {
+    background: #EAF2FA;
+    color: #102D59;
+}
+
+.view-btn:hover {
+    background: #102D59;
+    color: #FFFFFF;
+}
+
+.delete-btn {
+    background: #FDECEC;
+    color: #D64545;
+}
+
+.delete-btn:hover {
+    background: #D64545;
+    color: #FFFFFF;
+}
+
+
+/* =====================================
+   VIEW MODAL
+===================================== */
+
+.admission-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 25, 45, 0.55);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.admission-modal.show {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    background: #FFFFFF;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+}
+
+.modal-content h2 {
+    color: #102D59;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    border: none;
+    background: none;
+    font-size: 27px;
+    color: #64748B;
+    cursor: pointer;
+}
+
+.modal-detail {
+    padding: 13px 0;
+    border-bottom: 1px solid #E8EDF3;
+    font-size: 14px;
+    color: #26364D;
+}
+
+.modal-detail strong {
+    color: #102D59;
+}
+
+
+/* =====================================
+   RESPONSIVE - 768px
+===================================== */
+
+@media (max-width: 768px) {
+
+    .inquiries-section {
+        padding: 20px 15px;
+        margin-top: 18px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 19px;
+    }
+
+    .section-heading p {
+        font-size: 12px;
+    }
+
+    .inquiry-total {
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+
+    .inquiries-table {
+        min-width: 800px;
+    }
+
+    .inquiries-table th,
+    .inquiries-table td {
+        padding: 13px 11px;
+        font-size: 12px;
+    }
+
+    .modal-content {
+        padding: 28px 22px;
+    }
+}
+
+
+/* =====================================
+   RESPONSIVE - 480px
+===================================== */
+
+@media (max-width: 480px) {
+
+    .inquiries-section {
+        padding: 16px 10px;
+        border-radius: 10px;
+    }
+
+    .section-heading h2 {
+        font-size: 17px;
+    }
+
+    .section-heading p {
+        font-size: 11px;
+    }
+
+    .inquiry-total {
+        font-size: 11px;
+    }
+
+    .inquiries-table {
+        min-width: 750px;
+    }
+
+    .inquiries-table th,
+    .inquiries-table td {
+        padding: 12px 9px;
+        font-size: 11px;
+    }
+
+    .view-btn,
+    .delete-btn {
+        padding: 7px 9px;
+        font-size: 11px;
+    }
+
+    .modal-content {
+        padding: 25px 18px;
+    }
+
+    .modal-content h2 {
+        font-size: 19px;
+    }
+
+    .modal-detail {
+        font-size: 12px;
+    }
+}

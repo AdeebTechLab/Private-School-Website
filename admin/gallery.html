@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Gallery | Westbridge School</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+        <link rel="icon" href="../images/favicon.webp">
+
+    <link rel="stylesheet" href="../css/admin-gallery.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="admin-sidebar">
+
+            <div class="admin-brand">
+                <img src="../images/logo.webp" alt="Westbridge School">
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="admissions.html">
+                    <i class="fas fa-user-graduate"></i>
+                    <span>Admissions</span>
+                </a>
+
+                <a href="notices.html">
+                    <i class="fas fa-bullhorn"></i>
+                    <span>Notices</span>
+                </a>
+
+                <a href="gallery.html" class="active">
+                    <i class="fas fa-images"></i>
+                    <span>Gallery</span>
+                </a>
+
+                <a href="login.html">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="admin-main">
+
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Manage Gallery</h1>
+                    <p>Upload and manage school gallery photos</p>
+                </div>
+
+                <div class="admin-profile">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Administrator</span>
+                </div>
+
+            </header>
+
+
+            <!-- UPLOAD FORM -->
+            <section class="gallery-upload-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Upload New Photo</h2>
+                        <p>Add new photos to the school gallery</p>
+                    </div>
+                </div>
+
+                <form id="galleryForm">
+
+                    <div class="gallery-form-grid">
+
+                        <div class="gallery-field">
+
+                            <label for="galleryImage">
+                                Choose Image
+                            </label>
+
+                            <input
+                                type="file"
+                                id="galleryImage"
+                                accept="image/*"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="gallery-field">
+
+                            <label for="galleryCategory">
+                                Select Category
+                            </label>
+
+                            <select id="galleryCategory" required>
+
+                                <option value="">Choose Category</option>
+                                <option value="Events">School Events</option>
+                                <option value="Classrooms">Classrooms</option>
+                                <option value="Activities">Student Activities</option>
+                                <option value="Sports">Sports</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="image-preview" id="imagePreview">
+                        <i class="fas fa-image"></i>
+                        <p>Image preview will appear here</p>
+                    </div>
+
+
+                    <button type="submit" class="gallery-submit-btn">
+                        <i class="fas fa-upload"></i>
+                        Upload Photo
+                    </button>
+
+                    <p id="galleryMessage" class="gallery-message"></p>
+
+                </form>
+
+            </section>
+
+
+            <!-- EXISTING PHOTOS -->
+            <section class="existing-gallery-section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Gallery Photos</h2>
+                        <p>Manage your uploaded school photographs</p>
+                    </div>
+
+                    <span class="gallery-total" id="totalPhotos">
+                        0 Photos
+                    </span>
+
+                </div>
+
+
+                <div class="gallery-admin-grid" id="galleryAdminGrid">
+
+                    <div class="empty-gallery">
+                        No photos uploaded yet.
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+   <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+
+<script src="../js/firebase-config.js"></script>
+<script src="../js/admin-guard.js"></script>
+<script src="../js/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+
+/* =====================================
+   MANAGE NOTICES
+===================================== */
+
+.notice-form-section,
+.existing-notices-section {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(16, 45, 89, 0.06);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    color: #102D59;
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.notice-total {
+    background: #EAF2FA;
+    color: #102D59;
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* FORM */
+
+.notice-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.notice-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.notice-field label {
+    color: #26364D;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.notice-field input,
+.notice-field textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #DCE4EF;
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    color: #26364D;
+    background: #FFFFFF;
+    transition: 0.3s ease;
+}
+
+.notice-field input:focus,
+.notice-field textarea:focus {
+    border-color: #D9AD52;
+    box-shadow: 0 0 0 3px rgba(217, 173, 82, 0.12);
+}
+
+.notice-field textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.notice-submit-btn {
+    background: #102D59;
+    color: #FFFFFF;
+    border: none;
+    padding: 13px 23px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.notice-submit-btn:hover {
+    background: #D9AD52;
+    color: #102D59;
+    transform: translateY(-2px);
+}
+
+.notice-submit-btn i {
+    margin-right: 7px;
+}
+
+.notice-message {
+    margin-top: 14px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* EXISTING NOTICES */
+
+.notices-list {
+    display: grid;
+    gap: 18px;
+}
+
+.notice-card {
+    border: 1px solid #E3EAF2;
+    border-left: 4px solid #D9AD52;
+    padding: 22px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    background: #FFFFFF;
+}
+
+.notice-card-content {
+    flex: 1;
+}
+
+.notice-card h3 {
+    color: #102D59;
+    font-size: 18px;
+    margin-bottom: 9px;
+}
+
+.notice-card-date {
+    color: #B8872D;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.notice-card-description {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.notice-actions {
+    display: flex;
+    gap: 9px;
+    flex-shrink: 0;
+}
+
+.notice-actions button {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.edit-notice-btn {
+    background: #EAF2FA;
+    color: #102D59;
+}
+
+.delete-notice-btn {
+    background: #FDECEC;
+    color: #D64545;
+}
+
+.edit-notice-btn:hover {
+    background: #102D59;
+    color: #FFFFFF;
+}
+
+.delete-notice-btn:hover {
+    background: #D64545;
+    color: #FFFFFF;
+}
+
+.empty-notices {
+    text-align: center;
+    padding: 35px 15px;
+    color: #64748B;
+    background: #F8FAFC;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* =====================================
+   RESPONSIVE - 768px
+===================================== */
+
+@media (max-width: 768px) {
+
+    .notice-form-section,
+    .existing-notices-section {
+        padding: 22px;
+    }
+
+    .notice-form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    .notice-card {
+        padding: 18px;
+    }
+
+}
+
+/* =====================================
+   RESPONSIVE - 480px
+===================================== */
+
+@media (max-width: 480px) {
+
+    .notice-form-section,
+    .existing-notices-section {
+        padding: 16px;
+        border-radius: 10px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
+    .section-heading p {
+        font-size: 12px;
+    }
+
+    .notice-total {
+        padding: 8px 13px;
+    }
+
+    .notice-field input,
+    .notice-field textarea {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .notice-submit-btn {
+        width: 100%;
+    }
+
+    .notice-card {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .notice-card h3 {
+        font-size: 16px;
+    }
+
+    .notice-actions {
+        align-self: flex-end;
+    }
+
+}

@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Notices | Westbridge School</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="../css/notice-admin.css">
+        <link rel="icon" href="../images/favicon.webp">
+
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="admin-sidebar">
+
+            <div class="admin-brand">
+                <img src="../images/logo.webp" alt="Westbridge School">
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="admissions.html">
+                    <i class="fas fa-user-graduate"></i>
+                    <span>Admissions</span>
+                </a>
+
+                <a href="notices.html" class="active">
+                    <i class="fas fa-bullhorn"></i>
+                    <span>Notices</span>
+                </a>
+
+                <a href="gallery.html">
+                    <i class="fas fa-images"></i>
+                    <span>Gallery</span>
+                </a>
+
+                <a href="login.html">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="admin-main">
+
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Manage Notices</h1>
+                    <p>Create and manage school announcements</p>
+                </div>
+
+                <div class="admin-profile">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Administrator</span>
+                </div>
+
+            </header>
+
+
+            <!-- NOTICE FORM -->
+            <section class="notice-form-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Post New Notice</h2>
+                        <p>Share important announcements with students and parents</p>
+                    </div>
+                </div>
+
+                <form id="noticeForm">
+
+                    <input type="hidden" id="editNoticeId">
+
+                    <div class="notice-form-grid">
+
+                        <div class="notice-field">
+                            <label for="noticeTitle">Notice Title</label>
+                            <input type="text" id="noticeTitle"
+                                placeholder="Enter notice title" required>
+                        </div>
+
+                        <div class="notice-field">
+                            <label for="noticeDate">Notice Date</label>
+                            <input type="date" id="noticeDate" required>
+                        </div>
+
+                    </div>
+
+                    <div class="notice-field">
+                        <label for="noticeDescription">Description</label>
+                        <textarea id="noticeDescription" rows="5"
+                            placeholder="Write your notice here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="notice-submit-btn" id="noticeSubmitBtn">
+                        <i class="fas fa-paper-plane"></i>
+                        Post Notice
+                    </button>
+
+                    <p id="noticeMessage" class="notice-message"></p>
+
+                </form>
+
+            </section>
+
+
+            <!-- EXISTING NOTICES -->
+            <section class="existing-notices-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Existing Notices</h2>
+                        <p>View, edit and delete published announcements</p>
+                    </div>
+
+                    <span class="notice-total" id="totalNotices">0 Notices</span>
+                </div>
+
+                <div class="notices-list" id="noticesList">
+
+                    <div class="empty-notices">
+                        No notices published yet.
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+
+<script src="../js/firebase-config.js"></script>
+<script src="../js/admin-guard.js"></script>
+
+<!-- Notices JavaScript -->
+<script src="../js/notices.js"></script>
+</body>
+</html>

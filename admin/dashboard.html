@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Westbridge School</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+        <link rel="icon" href="../images/favicon.webp">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="admin-sidebar">
+
+        <div class="admin-brand">
+    <img src="../images/logo.webp" alt="Westbridge School">
+</div>
+
+        <p class="sidebar-label">MAIN MENU</p>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="active">
+                <i class="fas fa-chart-pie"></i> Dashboard
+            </a>
+
+            <a href="admissions.html">
+                <i class="fas fa-user-graduate"></i> Admissions
+            </a>
+
+            <a href="notices.html">
+                <i class="fas fa-bullhorn"></i> Notices
+            </a>
+
+            <a href="gallery.html">
+                <i class="fas fa-images"></i> Gallery
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">
+                <i class="fas fa-right-from-bracket"></i> Logout
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="admin-main">
+
+        <header class="dashboard-header">
+            <div>
+                <span class="dashboard-label">OVERVIEW</span>
+                <h1>Admin Dashboard</h1>
+                <p>Welcome back! Here's what's happening at your school.</p>
+            </div>
+
+            <div class="admin-profile">
+                <div class="profile-icon">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+                <div>
+                    <strong>Administrator</strong>
+                    <span>School Admin</span>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- SUMMARY CARDS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon navy-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <div>
+                    <p>Total Students</p>
+                    <h2>850</h2>
+                    <span>Enrolled Students</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon gold-icon">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                </div>
+                <div>
+                    <p>Total Teachers</p>
+                    <h2>45</h2>
+                    <span>Teaching Staff</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue-icon">
+                    <i class="fas fa-file-circle-plus"></i>
+                </div>
+                <div>
+                    <p>New Inquiries</p>
+                    <h2 id="inquiryCount">0</h2>
+                    <span>Admission Requests</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green-icon">
+                    <i class="fas fa-bullhorn"></i>
+                </div>
+                <div>
+                    <p>Active Notices</p>
+                    <h2>5</h2>
+                    <span>Published Notices</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- RECENT INQUIRIES -->
+        <section class="inquiries-section">
+
+            <div class="section-header">
+                <div>
+                    <span class="dashboard-label">ADMISSION MANAGEMENT</span>
+                    <h2>Recent Admission Inquiries</h2>
+                </div>
+
+                <a href="admissions.html" class="view-all-btn">
+                    View All <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="inquiries-table">
+                    <thead>
+                        <tr>
+                            <th>Student Name</th>
+                            <th>Father's Name</th>
+                            <th>Class</th>
+                            <th>Phone Number</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="inquiriesTable">
+                        <tr>
+                            <td colspan="5" class="empty-row">
+                                No admission inquiries available yet.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer class="admin-footer">
+            © 2026 Westbridge School. All Rights Reserved.
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+
+<script src="../js/firebase-config.js"></script>
+<script src="../js/admin-guard.js"></script>
+
+</body>
+</html>

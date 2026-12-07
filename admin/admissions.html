@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Admissions | Westbridge School</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+        <link rel="icon" href="../images/favicon.webp">
+
+    <link rel="stylesheet" href="../css/admission.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="admin-sidebar">
+
+            <div class="admin-brand">
+                <img src="../images/logo.webp" alt="Westbridge School">
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="admissions.html" class="active">
+                    <i class="fas fa-user-graduate"></i>
+                    <span>Admissions</span>
+                </a>
+
+                <a href="notices.html">
+                    <i class="fas fa-bullhorn"></i>
+                    <span>Notices</span>
+                </a>
+
+                <a href="gallery.html">
+                    <i class="fas fa-images"></i>
+                    <span>Gallery</span>
+                </a>
+
+                <a href="login.html">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="admin-main">
+
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Manage Admissions</h1>
+                    <p>View and manage student admission inquiries</p>
+                </div>
+
+                <div class="admin-profile">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Administrator</span>
+                </div>
+
+            </header>
+
+
+            <!-- ADMISSIONS TABLE -->
+            <section class="inquiries-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Admission Inquiries</h2>
+                        <p>All submitted admission applications</p>
+                    </div>
+
+                    <span class="inquiry-total" id="totalInquiries">
+                        0 Inquiries
+                    </span>
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table class="inquiries-table">
+
+                        <thead>
+                            <tr>
+                                <th>Student Name</th>
+                                <th>Father's Name</th>
+                                <th>Class</th>
+                                <th>Phone Number</th>
+                                <th>Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="admissionsTable">
+
+                            <tr>
+                                <td colspan="6" class="empty-message">
+                                    No admission inquiries found.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- VIEW MODAL -->
+    <div class="admission-modal" id="viewModal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="closeModal">
+                &times;
+            </button>
+
+            <h2>Admission Details</h2>
+
+            <div id="admissionDetails"></div>
+
+        </div>
+
+    </div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+
+<script src="../js/firebase-config.js"></script>
+<script src="../js/admin-guard.js"></script>
+<script src="../js/admin-admissions.js"></script>
+
+</body>
+</html>
