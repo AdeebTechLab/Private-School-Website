@@ -1,3 +1,4 @@
+
 // Firebase Configuration
 const firebaseConfig = {
     apiKey: "AIzaSyBmpmlO0ZDRVPIUgLOdAnpLRQNY2Y_LWa8",
@@ -9,8 +10,32 @@ const firebaseConfig = {
     measurementId: "G-ZSGM2YS6R7"
 };
 
-// Initialize Firebase
-firebase.initializeApp(firebaseConfig);
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
 
-// Initialize Authentication
-window.adminAuth = firebase.auth();
+    // Initialize Authentication
+    window.adminAuth = firebase.auth();
+
+    // Initialize Firestore Database
+    window.db = firebase.firestore();
+
+    // Enable Offline Persistence
+    window.db.enablePersistence({
+        synchronizeTabs: true
+    })
+    .then(function () {
+        console.log("Firestore offline persistence enabled!");
+    })
+    .catch(function (error) {
+
+        if (error.code === "failed-precondition") {
+            console.warn("Persistence unavailable: multiple tabs are open.");
+        }
+        else if (error.code === "unimplemented") {
+            console.warn("This browser does not support persistence.");
+        }
+        else {
+            console.error("Persistence error:", error);
+        }
+
+    });

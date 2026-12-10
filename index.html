@@ -35,6 +35,8 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="pages/about.html">About</a></li>
             <li><a href="pages/academics.html">Academics</a></li>
+                            <li><a href="./pages/learning-hub.html">Learning Hub</a></li>
+
             <li><a href="pages/admissions.html">Admissions</a></li>
             <li><a href="pages/gallery.html">Gallery</a></li>
             <li><a href="pages/contact.html">Contact</a></li>
@@ -132,29 +134,34 @@
             <div class="highlights-grid">
 
                 <!-- Teachers Card -->
-                <a href="highlights/teachers.html" class="highlight-card">
-                    <div class="highlight-icon">🎓</div>
-                    <h3>Qualified Teachers</h3>
-                    <p>Meet our dedicated and experienced teaching faculty.</p>
-                    <span class="highlight-link">Explore More →</span>
-                </a>
-
-                <!-- Labs Card -->
-               <a href="pages/about.html#labs-section" class="highlight-card">
-    <div class="highlight-icon">🔬</div>
-    <h3>Computer & Science Labs</h3>
-    <p>Explore our practical learning and modern lab facilities.</p>
-    <span class="highlight-link">Explore More →</span>
+<a href="highlights/teachers.html" class="highlight-card">
+    <div class="highlight-icon">
+        <i class="fa-solid fa-chalkboard-user"></i>
+    </div>
+    <h3>Qualified Teachers</h3>
+    <p>Meet our dedicated and experienced teaching faculty.</p>
+    <span class="highlight-link">Explore More</span>
 </a>
 
-                <!-- Environment Card -->
-                <a href="pages/about.html#mission-section" class="highlight-card">
-                    <div class="highlight-icon">🏫</div>
-                    <h3>Safe Environment</h3>
-                    <p>Discover our secure, caring and student-friendly campus.</p>
-                    <span class="highlight-link">Explore More →</span>
-                </a>
+<!-- Labs Card -->
+<a href="pages/about.html#labs-section" class="highlight-card">
+    <div class="highlight-icon">
+        <i class="fa-solid fa-microscope"></i>
+    </div>
+    <h3>Computer & Science Labs</h3>
+    <p>Explore our practical learning and modern lab facilities.</p>
+    <span class="highlight-link">Explore More</span>
+</a>
 
+<!-- Environment Card -->
+<a href="pages/about.html#mission-section" class="highlight-card">
+    <div class="highlight-icon">
+        <i class="fa-solid fa-shield-halved"></i>
+    </div>
+    <h3>Safe Environment</h3>
+    <p>Discover our secure, caring and student-friendly campus.</p>
+    <span class="highlight-link">Explore More</span>
+</a>
             </div>
 
         </div>
@@ -196,7 +203,7 @@
                 </p>
 
                 <a href="pages/about.html" class="principal-btn">
-                    Learn More <span>→</span>
+                    Learn More <span></span>
                 </a>
 
             </div>
@@ -219,7 +226,7 @@
 
             <!-- FEATURED NOTICE -->
 
-            <div class="featured-notice">
+            <div class="featured-notice" id="featuredNotice">
 
                 <span class="important-badge">IMPORTANT</span>
 
@@ -240,7 +247,7 @@
 
             <!-- LATEST NOTICES -->
 
-            <div class="latest-notices">
+            <div class="latest-notices" id="latestNotices">
 
                 <!-- <h2>Latest Notices</h2> -->
 
@@ -372,7 +379,12 @@
 
 
 
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 
+<script src="js/firebase-config.js"></script>
+<script src="js/home-notices.js"></script>
 
     <script src="./js/main.js"></script>
 

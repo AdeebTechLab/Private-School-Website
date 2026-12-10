@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recorded Lessons | Westbridge School</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="icon" href="../images/favicon.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div class="admin-layout">
+
+    <aside class="admin-sidebar">
+
+            <div class="admin-brand">
+                <img src="../images/logo.webp" alt="Westbridge School">
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="admissions.html">
+                    <i class="fas fa-user-graduate"></i>
+                    <span>Admissions</span>
+                </a>
+
+                <a href="notices.html">
+                    <i class="fas fa-bullhorn"></i>
+                    <span>Notices</span>
+                </a>
+                <a href="recorded-lessons.html" class="active">
+    <i class="fas fa-video"></i> Recorded Lessons
+</a>
+<a href="timetable.html">
+    <i class="fas fa-calendar-alt"></i> Timetable
+</a>
+
+                <a href="gallery.html">
+                    <i class="fas fa-images"></i>
+                    <span>Gallery</span>
+                </a>
+
+                <a href="login.html">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+    <main class="admin-main">
+
+        <header class="dashboard-header">
+            <div>
+                <span class="dashboard-label">LEARNING HUB</span>
+                <h1>Recorded Lessons</h1>
+                <p>Add and manage lessons for your students.</p>
+            </div>
+        </header>
+
+        <section class="inquiries-section" style="padding:25px; margin-bottom:25px;">
+            <div class="section-header">
+                <div>
+                    <span class="dashboard-label">LESSON MANAGEMENT</span>
+                    <h2 id="formHeading">Add New Lesson</h2>
+                </div>
+            </div>
+
+            <form id="lessonForm">
+                <input type="hidden" id="lessonId">
+
+                <div class="stats-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+
+                    <div>
+                        <label for="lessonTitle">Lesson Title *</label>
+                        <input id="lessonTitle" type="text" required placeholder="e.g. Algebra Chapter 3">
+                    </div>
+
+                    <div>
+                        <label for="classLevel">Class *</label>
+                        <select id="classLevel" required>
+                            <option value="">Select Class</option>
+                            <option value="6">Class 6</option>
+                            <option value="7">Class 7</option>
+                            <option value="8">Class 8</option>
+                            <option value="9">Class 9</option>
+                            <option value="10">Class 10</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="subject">Subject *</label>
+                        <select id="subject" required>
+                            <option value="">Select Subject</option>
+                            <option value="mathematics">Mathematics</option>
+                            <option value="english">English</option>
+                            <option value="science">Science</option>
+                            <option value="computer">Computer</option>
+                            <option value="physics">Physics</option>
+                            <option value="chemistry">Chemistry</option>
+                            <option value="biology">Biology</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="teacher">Teacher Name *</label>
+                        <input id="teacher" type="text" required placeholder="e.g. Mr. Ahmed">
+                    </div>
+
+                    <div>
+                        <label for="duration">Duration</label>
+                        <input id="duration" type="text" placeholder="e.g. 40 minutes">
+                    </div>
+
+                    <div>
+                        <label for="recordedAt">Recorded Date</label>
+                        <input id="recordedAt" type="date">
+                    </div>
+
+                    <div>
+                        <label for="videoUrl">YouTube Video Link *</label>
+                        <input id="videoUrl" type="url" required placeholder="https://www.youtube.com/watch?v=...">
+                    </div>
+
+                    <div>
+                        <label for="thumbnailUrl">Thumbnail URL (Optional)</label>
+                        <input id="thumbnailUrl" type="url" placeholder="https://...">
+                    </div>
+                </div>
+
+                <div style="margin-top:18px;">
+                    <label for="description">Lesson Description *</label>
+                    <textarea id="description" rows="4" required placeholder="Write a short lesson description..." style="width:100%;"></textarea>
+                </div>
+
+                <div style="margin:18px 0;">
+                    <label>
+                        <input type="checkbox" id="published" checked>
+                        Publish this lesson for students
+                    </label>
+                </div>
+
+                <p id="lessonMessage" role="status" style="margin:12px 0;"></p>
+
+                <button type="submit" class="view-all-btn" id="saveLessonBtn">
+                    <i class="fas fa-plus"></i> Save Lesson
+                </button>
+
+                <button type="button" id="cancelEditBtn" class="view-all-btn" style="display:none;">
+                    Cancel Edit
+                </button>
+            </form>
+        </section>
+
+        <section class="inquiries-section">
+            <div class="section-header">
+                <div>
+                    <span class="dashboard-label">FIRESTORE DATABASE</span>
+                    <h2>All Recorded Lessons</h2>
+                </div>
+                <span id="lessonCount">0 Lessons</span>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="inquiries-table">
+                    <thead>
+                        <tr>
+                            <th>Lesson</th>
+                            <th>Class</th>
+                            <th>Subject</th>
+                            <th>Teacher</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lessonsTable">
+                        <tr>
+                            <td colspan="6" class="empty-row">Loading lessons...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer class="admin-footer">
+            © 2026 Westbridge School. All Rights Reserved.
+        </footer>
+    </main>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+
+<script src="../js/firebase-config.js"></script>
+<script src="../js/admin-guard.js"></script>
+<script src="../js/recorded-lessons.js"></script>
+</body>
+</html>

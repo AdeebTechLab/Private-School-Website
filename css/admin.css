@@ -1036,3 +1036,357 @@ body {
         line-height: 1.6;
     }
 }
+
+
+
+/* =================================
+   RECORDED LESSONS ADMIN PAGE
+================================= */
+
+.lesson-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.lesson-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.lesson-field label,
+.lesson-description label {
+    color: #26364d;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.lesson-field input,
+.lesson-field select,
+.lesson-description textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dce3ed;
+    border-radius: 9px;
+    background: #fff;
+    color: #26364d;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.lesson-field input:focus,
+.lesson-field select:focus,
+.lesson-description textarea:focus {
+    border-color: #102d59;
+    box-shadow: 0 0 0 3px rgba(16, 45, 89, 0.08);
+}
+
+.lesson-description {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.lesson-description textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.lesson-publish {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    color: #26364d;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.lesson-publish input {
+    width: 17px;
+    height: 17px;
+    accent-color: #102d59;
+}
+
+.lesson-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.lesson-actions button {
+    border: none;
+    border-radius: 6px;
+    padding: 8px 11px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.edit-lesson {
+    background: #e8eef8;
+    color: #102d59;
+}
+
+.toggle-lesson {
+    background: #fff4d9;
+    color: #8a6414;
+}
+
+.delete-lesson {
+    background: #fdeaea;
+    color: #bd3535;
+}
+
+.lesson-actions button:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+.lesson-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.lesson-status.published {
+    background: #e5f6ec;
+    color: #20834b;
+}
+
+.lesson-status.draft {
+    background: #fff1df;
+    color: #a36b19;
+}
+
+#lessonMessage {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#saveLessonBtn,
+#cancelEditBtn {
+    border: none;
+    border-radius: 7px;
+    padding: 12px 20px;
+    background: #102d59;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#saveLessonBtn:hover,
+#cancelEditBtn:hover {
+    background: #c49a45;
+}
+
+#saveLessonBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#cancelEditBtn {
+    background: #64748b;
+    margin-left: 8px;
+}
+
+#lessonCount {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .lesson-form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .lesson-actions {
+        min-width: 150px;
+    }
+
+    .table-wrapper {
+        overflow-x: auto;
+    }
+
+    .inquiries-table {
+        min-width: 750px;
+    }
+}
+
+@media (max-width: 480px) {
+    .lesson-actions button {
+        padding: 7px 9px;
+        font-size: 11px;
+    }
+
+    #saveLessonBtn,
+    #cancelEditBtn {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+/* Recent Recorded Lessons */
+.inquiries-section {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.inquiries-section .table-wrapper {
+    display: block !important;
+    overflow-x: auto;
+}
+
+#recentLessonsTable {
+    display: table-row-group !important;
+}
+
+
+/* =================================
+   TIMETABLE ADMIN PAGE
+================================= */
+
+#timetableForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    padding: 25px 0;
+}
+
+#timetableForm .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+#timetableForm label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #26364D;
+}
+
+#timetableForm input,
+#timetableForm select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dce3ed;
+    border-radius: 9px;
+    background: #F8FAFD;
+    color: #26364D;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+#timetableForm input:focus,
+#timetableForm select:focus {
+    border-color: #102D59;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(16, 45, 89, 0.08);
+}
+
+#saveScheduleBtn {
+    grid-column: 1 / -1;
+    width: fit-content;
+    padding: 13px 28px;
+    background: #102D59;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#saveScheduleBtn:hover {
+    background: #D9AD52;
+    color: #102D59;
+}
+
+#saveScheduleBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* TIMETABLE TABLE */
+
+#timetableTable tr td {
+    padding: 16px 14px;
+    vertical-align: middle;
+}
+
+#timetableTable .edit-btn,
+#timetableTable .delete-btn {
+    padding: 8px 13px;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 3px;
+    transition: 0.3s ease;
+}
+
+#timetableTable .edit-btn {
+    background: #E6B85C;
+    color: #102D59;
+}
+
+#timetableTable .delete-btn {
+    background: #FCE8E8;
+    color: #B42318;
+}
+
+#timetableTable .edit-btn:hover {
+    background: #102D59;
+    color: #fff;
+}
+
+#timetableTable .delete-btn:hover {
+    background: #B42318;
+    color: #fff;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    #timetableForm {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    #saveScheduleBtn {
+        width: 100%;
+    }
+
+    #timetableForm input,
+    #timetableForm select {
+        font-size: 13px;
+    }
+
+    #timetableTable {
+        min-width: 700px;
+    }
+
+}

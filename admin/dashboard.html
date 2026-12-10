@@ -38,7 +38,12 @@
             <a href="notices.html">
                 <i class="fas fa-bullhorn"></i> Notices
             </a>
-
+<a href="recorded-lessons.html">
+    <i class="fas fa-video"></i> Recorded Lessons
+</a>
+<a href="timetable.html">
+    <i class="fas fa-calendar-alt"></i> Timetable
+</a>
             <a href="gallery.html">
                 <i class="fas fa-images"></i> Gallery
             </a>
@@ -122,6 +127,17 @@
                 </div>
             </div>
 
+            <div class="stat-card">
+    <div class="stat-icon navy-icon">
+        <i class="fas fa-video"></i>
+    </div>
+    <div>
+        <p>Recorded Lessons</p>
+        <h2 id="recordedLessonCount">0</h2>
+        <span>Uploaded Lessons</span>
+    </div>
+</div>
+
         </section>
 
 
@@ -163,6 +179,41 @@
 
         </section>
 
+
+<section class="inquiries-section">
+    <div class="section-header">
+        <div>
+            <span class="dashboard-label">LEARNING HUB</span>
+            <h2>Recent Recorded Lessons</h2>
+        </div>
+
+        <a href="recorded-lessons.html" class="view-all-btn">
+            Manage Lessons <i class="fas fa-arrow-right"></i>
+        </a>
+    </div>
+
+    <div class="table-wrapper">
+        <table class="inquiries-table">
+            <thead>
+                <tr>
+                    <th>Lesson Title</th>
+                    <th>Class</th>
+                    <th>Subject</th>
+                    <th>Teacher</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="recentLessonsTable">
+                <tr>
+                    <td colspan="5" class="empty-row">Loading lessons...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+
         <footer class="admin-footer">
             © 2026 Westbridge School. All Rights Reserved.
         </footer>
@@ -173,9 +224,11 @@
 
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 
 <script src="../js/firebase-config.js"></script>
 <script src="../js/admin-guard.js"></script>
+<script src="../js/dashboard.js"></script>
 
 </body>
 </html>

@@ -1,0 +1,163 @@
+/* ==================================
+   ANNUAL DAY PHOTO GALLERY POPUP
+================================== */
+
+.event-album-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.event-album-modal.is-open {
+    display: flex;
+}
+
+.event-album-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(7, 20, 39, 0.80);
+    backdrop-filter: blur(5px);
+}
+
+.event-album-dialog {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1050px;
+    max-height: 88vh;
+    overflow-y: auto;
+    padding: 35px;
+    border-radius: 18px;
+    background: #FFFFFF;
+    border: 1px solid #D9AD52;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Close Button */
+
+.event-album-close {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #102D59;
+    color: #FFFFFF;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.event-album-close:hover {
+    background: #D9AD52;
+    color: #102D59;
+}
+
+/* Heading */
+
+.event-album-heading {
+    margin-bottom: 25px;
+}
+
+.event-album-heading span {
+    color: #B8872D;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.event-album-heading h2 {
+    margin: 10px 0;
+    color: #102D59;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+}
+
+.event-album-heading p {
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Images Grid */
+
+.event-album-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.event-album-photo {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #E3EAF2;
+    background: #F4F7FC;
+}
+
+.event-album-photo img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.event-album-photo figcaption {
+    padding: 12px;
+    color: #26364D;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Background Scroll Lock */
+
+body.album-modal-open {
+    overflow: hidden;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    .event-album-dialog {
+        padding: 25px 20px;
+    }
+
+    .event-album-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .event-album-photo img {
+        height: 170px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .event-album-modal {
+        padding: 10px;
+    }
+
+    .event-album-dialog {
+        padding: 22px 14px;
+        max-height: 90vh;
+    }
+
+    .event-album-heading h2 {
+        font-size: 25px;
+    }
+
+    .event-album-photo img {
+        height: 130px;
+    }
+
+}
